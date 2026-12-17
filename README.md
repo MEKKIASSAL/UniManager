@@ -1,0 +1,2 @@
+# UniManager
+Student Management Platform
